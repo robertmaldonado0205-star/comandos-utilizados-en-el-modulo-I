@@ -1,0 +1,49 @@
+Comandos usados practica 1:
+1) Sudo dnf install @cinnamon-desktop-environment
+2) Sudo systemctl set-default graphical.target
+
+Comandos usados practica 2
+1)Nmcli connection show 
+2)Nmcli connection modify ens160 ipv4.addresses 192.168.10.30/24
+3)Nmcli connection modify ens160 ipv4.gateway 192.168.10.1
+4)Nmcli connection modify ens160 ipv4.dns 8.8.8.8
+5)Nmcli connection modify ens160 ipv4.dns8.8.4.4
+6)Nmcli connection modify ens160 ipv4.method manual
+7)Nmcli connection up ens160
+8)ifconfig
+9)Nmcli connection delete ens160
+10)Nmcli connection add type ethernet con-name ns160 ifname ns160
+11) Nmcli connection up ens160
+12)clear
+
+Comandos usados practica 3
+1)sudo adduser "Nombre del usuario creado"
+2)sudo passwd "Nombre del usuario"
+3)sudo usermod -aG Wheel "Nombre del usuario"
+4)sudo groupadd "Nombre del grupo"
+5)sudo usermod -aG "Nombre del grupo" "Nombre del usuario"
+6)sudo userdel -r "Nombre del usuario"
+7) sudo groupdel "Nombre del grupo"
+
+
+
+Comandos usados practica 4
+
+1)ls 
+2)cd 
+3)mkdir "Nombre del directorio a crear" ejemplo: Materia
+4)cd "Nombre del directorio"
+5)vi "Nombre del archivo a crear" ejemplo: estudiantes.txt
+5)cat "Nombre del archivo"
+6)ls -l 
+7)chmod 700  "Nombre del archivo"
+8)chmod u-rwx  "Nombre del archivo"
+9)chmod g+rwx  "Nombre del archivo"
+10)chmod 777  "Nombre del archivo"
+11) cd..
+12) pwd
+13) cp 
+14) clear 
+15) rm -d 
+16) rm -r
+
